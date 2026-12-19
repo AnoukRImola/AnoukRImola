@@ -1,86 +1,88 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7cf5d4,50:8b9cff,100:f58bd6&height=220&section=header&text=Anouk%20Rímola&fontSize=64&fontColor=0a0f1c&fontAlignY=36&desc=Software%20Engineer%20·%20Stellar%20·%20Privacy%20%26%20Protocols&descSize=20&descAlignY=58&descColor=0a0f1c" width="100%"/>
 
-# Hi, I'm Anouk Rímola 👋
+<p align="center">
+  <img src="https://img.shields.io/badge/🏆_Avalanche_Hackathon-2025_winner-7cf5d4?style=flat-square&labelColor=0a0f1c"/>
+  <img src="https://img.shields.io/badge/🏆_Stellar_House_Argentina-2025_winner-8b9cff?style=flat-square&labelColor=0a0f1c"/>
+  <img src="https://img.shields.io/badge/🚀_HackMeridian-top_7_%2F_125-f58bd6?style=flat-square&labelColor=0a0f1c"/>
+  <img src="https://img.shields.io/badge/✦_Stellar-Ambassador-c9d1e6?style=flat-square&labelColor=0a0f1c"/>
+</p>
 
-**Software Engineer | Blockchain & Open Source**
-
-I'm a self-taught software engineer with a background in web development, currently expanding my knowledge of **backend systems, blockchain infrastructure, and protocol engineering**.
-
-My work is primarily focused on the **Stellar ecosystem**, where I've been building decentralized applications, exploring privacy-preserving payments, and contributing to open-source projects.
-
-I'm particularly interested in understanding how systems work beneath the application layer — from distributed systems and networking to cryptography and protocol design.
-
----
-
-### 🔬 Areas of Interest
-
-- **Systems Engineering** — Backend development, distributed systems, networking, and infrastructure.
-- **Blockchain Protocols** — Stellar architecture, consensus mechanisms, and protocol design.
-- **Applied Cryptography** — Zero-knowledge proofs, privacy-preserving payments, and cryptographic protocols.
-- **Open Source** — Contributing to blockchain infrastructure and developer tooling.
-- **Research** — Exploring technical papers, protocol implementations, and open research problems.
-
-### 🛠 Tech Stack
-
-**Languages**
-
-![Go](https://img.shields.io/badge/Go-252B33?style=flat-square&logo=go&logoColor=00ADD8)
-![Rust](https://img.shields.io/badge/Rust-252B33?style=flat-square&logo=rust&logoColor=FFFFFF)
-![TypeScript](https://img.shields.io/badge/TypeScript-252B33?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-252B33?style=flat-square&logo=javascript&logoColor=F7DF1E)
-
-**Blockchain & Smart Contracts**
-
-![Stellar](https://img.shields.io/badge/Stellar-252B33?style=flat-square&logo=stellar&logoColor=FFFFFF)
-![Soroban](https://img.shields.io/badge/Soroban-252B33?style=flat-square&logo=stellar&logoColor=FFFFFF)
-![Solidity](https://img.shields.io/badge/Solidity-252B33?style=flat-square&logo=solidity&logoColor=FFFFFF)
-![Hardhat](https://img.shields.io/badge/Hardhat-252B33?style=flat-square&logo=ethereum&logoColor=FFFFFF)
-
-**Infrastructure & Tools**
-
-![Docker](https://img.shields.io/badge/Docker-252B33?style=flat-square&logo=docker&logoColor=2496ED)
-![AWS](https://img.shields.io/badge/AWS-252B33?style=flat-square&logo=amazonaws&logoColor=FF9900)
-![Linux](https://img.shields.io/badge/Linux-252B33?style=flat-square&logo=linux&logoColor=FFFFFF)
-![Git](https://img.shields.io/badge/Git-252B33?style=flat-square&logo=git&logoColor=F05032)
-![Node.js](https://img.shields.io/badge/Node.js-252B33?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-
-**Frontend & Applications**
-
-![React](https://img.shields.io/badge/React-252B33?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-252B33?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-252B33?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-252B33?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+I'm a software engineer from Costa Rica 🇨🇷 focused on the **Stellar ecosystem**. I build dApps, I work on **privacy-preserving payments**, and I like to understand how things work *below* the application layer: consensus, networking, cryptography and protocol design.
 
 ---
 
-### 🚀 Selected Work
+### 🛡️ Featured project
 
-**Lendara Shield — Privacy-Preserving Payments on Stellar**
+<table>
+  <tr>
+    <td>
+      <h3>Lendara Shield</h3>
+      Privacy-preserving payments on Stellar, built with Nethermind's <b>Stellar Private Payments (SPP)</b>.<br/><br/>
+      <img src="https://img.shields.io/badge/HackMeridian_2026-Top_7_of_125-f58bd6?style=for-the-badge&labelColor=0a0f1c"/>
+      <img src="https://img.shields.io/badge/Soroban-0a0f1c?style=for-the-badge&logo=stellar&logoColor=7cf5d4"/>
+      <img src="https://img.shields.io/badge/Zero--Knowledge-0a0f1c?style=for-the-badge"/>
+    </td>
+  </tr>
+</table>
 
-Building privacy-focused financial applications using Nethermind's Stellar Private Payments (SPP) technology.
+### 🔬 What I work on
 
-Developed during HackMeridian 2026, placing among the top 7 projects out of 125 participants.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>⛓️ Protocols</h4>
+      Stellar architecture, consensus and protocol design. Building on Soroban and contributing to ecosystem tooling.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🔐 Applied crypto</h4>
+      Zero-knowledge proofs and private payments. Making on-chain finance usable without exposing everything.
+    </td>
+    <td width="33%" valign="top">
+      <h4>⚙️ Systems</h4>
+      Backends in Rust and Go, distributed systems and infrastructure. Understanding the layers underneath.
+    </td>
+  </tr>
+</table>
 
-**Open Source & Stellar Ecosystem**
+### 🛠️ Stack
 
-Contributing to open-source projects and exploring blockchain infrastructure, developer tooling, and protocol implementations within the Stellar ecosystem.
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=rust,go,ts,js&theme=dark" height="36"/></td>
+  </tr>
+  <tr>
+    <td><b>Blockchain</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Stellar-0a0f1c?style=for-the-badge&logo=stellar&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Soroban-0a0f1c?style=for-the-badge&logo=stellar&logoColor=7cf5d4"/>
+      <img src="https://img.shields.io/badge/Solidity-0a0f1c?style=for-the-badge&logo=solidity&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Hardhat-0a0f1c?style=for-the-badge&logo=ethereum&logoColor=f7df1e"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infra</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,aws,linux,git,nodejs,postgres&theme=dark" height="36"/></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" height="36"/> <sub>+ React Native</sub></td>
+  </tr>
+</table>
+
+### 📖 Currently learning
+
+`Go & Rust systems programming` · `OS & networking` · `distributed consensus` · `ZK proofs & signatures` · `reading protocol papers`
 
 ---
 
-### 📖 Currently Learning
+<p align="center">
+  <i>Long-term goal: help design, build and research decentralized protocols.</i><br/>
+  <sub>Also building products at <a href="https://github.com/yawok-labs"><b>Yawök Labs</b></a></sub>
+</p>
 
-My current learning journey focuses on:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7cf5d4,50:8b9cff,100:f58bd6&height=100&section=footer" width="100%"/>
 
-- **Go & Rust** — Backend and systems programming.
-- **Computer Science** — Operating systems, networking, algorithms, and data structures.
-- **Distributed Systems** — Consensus, fault tolerance, and distributed architectures.
-- **Cryptography** — Zero-knowledge proofs, digital signatures, and privacy protocols.
-- **Protocol Research** — Reading technical papers, understanding implementations, and exploring open problems.
-
-My long-term goal is to contribute to the design, engineering, and research of decentralized protocols.
-
----
-
-*Learning through building, experimenting, and contributing to open source.*
 
 
 
